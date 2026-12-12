@@ -24,9 +24,15 @@ An end-to-end data analytics project using the Brazilian Olist E-Commerce datase
 - Window Functions
 
 ## Tableau Dashboards
-1. Customer Analysis
-2. Sales & Revenue Analysis
-3. Product Category Analysis
+
+Click below to explore the interactive dashboards:
+
+- [Customer Analysis Dashboard](https://public.tableau.com/app/profile/jayesh.chelani3034/viz/E-CommerceCustomerAnalysisSQLTableau/E-CommerceCustomerAnalysis)
+
+- [Sales & Revenue Dashboard](https://public.tableau.com/app/profile/jayesh.chelani3034/viz/E-CommerceSalesRevenueAnalysisSQLTableau/E-CommerceSalesRevenueAnalysis)
+
+- [Product Category Dashboard](https://public.tableau.com/app/profile/jayesh.chelani3034/viz/E-CommerceProductCategoryAnalysisSQLTableau/E-CommerceProductCategoryAnalysis)
+
 
 ## Key Findings
 - Analyzed 99,441 customer orders.
